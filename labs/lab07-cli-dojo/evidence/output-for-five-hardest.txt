@@ -1,1 +1,32 @@
+=== 8: IPv4 and gateway === 
+   IPv4 Address. . . . . . . . . . . : 10.0.2.15
+   Default Gateway . . . . . . . . . : fe80::2%3
+=== 13: who listens on port 135 === 
+  TCP    0.0.0.0:135            0.0.0.0:0              LISTENING       396
+  TCP    [::]:135               [::]:0                 LISTENING       396
+=== 14: PID to program === 
 
+Image Name                     PID Session Name        Session#    Mem Usage
+========================= ======== ================ =========== ============
+svchost.exe                    396 Services                   0     17,752 K
+=== 16: logs changed in 7 days === 
+
+"C:\Windows\Logs\CBS" 12/4/2026
+"C:\Windows\Logs\DISM" 12/4/2026
+"C:\Windows\Logs\IsolationSession.log" 12/4/2026
+"C:\Windows\Logs\MeasuredBoot" 12/4/2026
+"C:\Windows\Logs\MoSetup" 12/5/2026
+"C:\Windows\Logs\NetSetup" 12/5/2026
+"C:\Windows\Logs\StorGroupPolicy.log" 12/4/2026
+"C:\Windows\Logs\waasmedic" 12/4/2026
+"C:\Windows\Logs\WindowsUpdate" 12/4/2026
+"C:\Windows\Logs\CBS\CBS.log" 12/4/2026
+"C:\Windows\Logs\CBS\container.etl" 12/4/2026
+"C:\Windows\Logs\DISM\dism.log" 12/4/2026
+"C:\Windows\Logs\MoSetup\BlueBox.log" 12/5/2026
+"C:\Windows\Logs\NetSetup\service.0.etl" 12/4/2026
+"C:\Windows\Logs\waasmedic\waasmedic.20261204_094503_378.etl" 12/4/2026
+"C:\Windows\Logs\waasmedic\waasmedic.20261204_094840_540.etl" 12/4/2026
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261204.144259.679.1.etl" 12/4/2026
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261204.144259.679.2.etl" 12/4/2026
+"C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261204.144259.679.3.etl" 12/4/2026
