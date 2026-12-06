@@ -1,6 +1,6 @@
 # Lab 7 — CLI dojo
  
-Pair: Tair + Robert · Started: 16:25 · Finished: 17:00
+Pair: Amirgali A. + Kelis A. · Started: 16:25 · Finished: 17:00
  
 Everything was done in the Command Prompt on the Windows guest, with no graphical tools. Working folder: `C:\dojo`.
  
