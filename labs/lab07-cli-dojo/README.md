@@ -56,3 +56,5 @@ Everything was done in the Command Prompt on the Windows guest, with no graphica
 - 20: in the normal window `sfc` said I must be an administrator. I ran it again in the Administrator window.
 - Evidence file: my first header for the `forfiles` block said "16", but that command is challenge 17. I rebuilt the file with the correct numbers.
  
+## AI use
+none
