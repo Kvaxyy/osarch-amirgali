@@ -1,0 +1,2 @@
+Usage: /home/tkr/Downloads/bandit.sh <level>
+exit code: 1
