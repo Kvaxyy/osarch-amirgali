@@ -78,4 +78,3 @@ The following text files will be added after the script is implemented and teste
 - `evidence/script-run-no-argument.txt` — the refusal message and exit code.
 - `evidence/shellcheck-clean.txt` — ShellCheck output with no findings.
 
-Before adding evidence to GitHub, check each file for passwords and remove any sensitive output.
