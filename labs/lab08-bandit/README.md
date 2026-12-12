@@ -1,6 +1,6 @@
 # Lab 8 — Bandit 0–12 and a Bash script
 
-**Pair:** [Name 1] / [Name 2]  
+**Pair:** Amirgali A. / Kelis A.
 **Date:** 12 December 2026
 
 ## Levels
