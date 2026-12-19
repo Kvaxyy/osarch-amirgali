@@ -13,7 +13,7 @@
 | `getent hosts google.com` | IP addresses for google.com | No output again | Failure is repeatable. |
 | `resolvectl query google.com` | IP addresses for google.com | `connection timed out` | The configured DNS is not answering this query. |
 | `sudo resolvectl dns enp0s3 1.1.1.1` | Temporarily set a different DNS server | No output or error | Temporary DNS change was accepted; test it. |
-| `getent hosts google.com` | IP addresses for google.com | Returned four IPv6 addresses; [output](evidence/linux-getent-temporary.txt) | Names resolve with `1.1.1.1`; the DNS setting is the cause area. |
+| `getent hosts google.com` | IP addresses for google.com | Returned four IPv6 addresses; [output](evidence/linux-getent-hosts.txt) | Names resolve with `1.1.1.1`; the DNS setting is the cause area. |
 | `ls /etc/netplan` | Find the network configuration file | `00-installer-config.yaml` | Inspect this file for the persistent DNS setting. |
 | `sudo cat /etc/netplan/*.yaml` | See the persistent DNS setting | `use-dns: false` and `addresses: [10.255.255.53]` | Ubuntu ignores DHCP DNS and uses the manually configured server that timed out. |
 | `sudo nano /etc/netplan/00-installer-config.yaml` | Replace the faulty DNS address | Changed `[10.255.255.53]` to `[1.1.1.1]` | Persistent configuration edited; verify it. |
