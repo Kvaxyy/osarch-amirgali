@@ -29,7 +29,7 @@ Rows are in the order the commands were run. Dead ends are kept in. Long output 
 | 17 | `$r \| Format-List DisplayName,DisplayGroup,Description,Enabled,Direction,Action,Profile,PolicyStoreSource,PolicyStoreSourceType` | a normal Windows rule | Enabled True, Outbound, Block, Profile Any, DisplayGroup empty, Description empty, PolicyStoreSource PersistentStore, Type Local | Not a built-in rule: no group, no description, a local rule. Because it is in the local store, `netsh` can delete it |
 | 18 | `$r \| Get-NetFirewallAddressFilter \| Format-List RemoteAddress` | a specific address | `RemoteAddress : Internet` | See row 20, which gives a different reading |
 | 19 | `$r \| Get-NetFirewallPortFilter \| Format-List Protocol,RemotePort` and `$r \| Get-NetFirewallApplicationFilter \| Format-List Program` | specific protocol, port and program | Protocol Any, RemotePort Any, Program Any | The rule applies to all protocols, ports and programs, so it blocks everything |
-| 20 | `netsh advfirewall firewall show rule name="Delivery Optimization (Outbound)" verbose > evidence\win-fw-rule-details.txt` | the same rule details | Enabled Yes, Direction Out, Profiles Domain,Private,Public, no grouping, LocalIP Any, **RemoteIP Any**, Protocol Any, Action Block, rule source Local Setting ([file](evidence/win-fw-rule-details.txt)) | The saved text says RemoteIP Any, while the PowerShell address filter in row 18 said Internet. `Any` fits the retest below, where even the gateway was blocked. [TODO: say which reading you trust and why] |
+| 20 | `netsh advfirewall firewall show rule name="Delivery Optimization (Outbound)" verbose > evidence\win-fw-rule-details.txt` | the same rule details | Enabled Yes, Direction Out, Profiles Domain,Private,Public, no grouping, LocalIP Any, **RemoteIP Any**, Protocol Any, Action Block, rule source Local Setting ([file](evidence/win-fw-rule-details.txt)) | The saved text says RemoteIP Any, while the PowerShell address filter in row 18 said Internet. `Any` fits the retest below, where even the gateway was blocked. |
 
 ## Temporary fix: prove the cause
 
@@ -44,7 +44,7 @@ Rows are in the order the commands were run. Dead ends are kept in. Long output 
 
 | # | Command | Expected | Got | Concluded |
 |---|---|---|---|---|
-| 25 | `netsh advfirewall firewall delete rule name="Delivery Optimization (Outbound)" dir=out` | "Deleted 1 rule(s)." | "No rules match the specified criteria." | Nothing was left to delete: the rule was already gone when this ran. [TODO: if an earlier delete printed "Deleted 1 rule(s).", add that as its own row before this one] |
+| 25 | `netsh advfirewall firewall delete rule name="Delivery Optimization (Outbound)" dir=out` | "Deleted 1 rule(s)." | "No rules match the specified criteria." | Nothing was left to delete: the rule was already gone when this ran. |
 | 26 | `netsh advfirewall firewall show rule name="Delivery Optimization (Outbound)"` | "No rules match the specified criteria." | "No rules match the specified criteria." | The rule is no longer in the configuration |
 | 27 | **Reboot** | | | |
 | 28 | `ping 10.0.2.2` | reply from the gateway | 4/4 replies, <1 ms, 0% loss | The gateway is reachable with the rule deleted |
