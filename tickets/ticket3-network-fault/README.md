@@ -90,6 +90,7 @@ On Windows, PowerShell was easier for the decisive step. `Get-NetFirewallRule` c
 | `linux-dns-after-reboot.txt` | The active DNS server was still `1.1.1.1` after reboot. |
 | `linux-getent-after-reboot.txt` | `google.com` resolved after reboot. |
 | `linux-ping-after-reboot.txt` | Internet connectivity by IP remained working after reboot. |
+| `linux-netplan-before.txt` | Shows wrong settings of DNS. |
 
 ## 5. What I would do differently
 
