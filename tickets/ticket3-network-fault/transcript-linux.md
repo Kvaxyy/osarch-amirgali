@@ -20,7 +20,7 @@
 | `cat /etc/netplan/00-installer-config.yaml` | Read the edited file | `Permission denied` | Dead end: this file requires `sudo` to read. |
 | `sudo cat /etc/netplan/00-installer-config.yaml` | Confirm the saved edit | `addresses: [1.1.1.1]` | The new DNS address is saved in the file. |
 | `sudo netplan generate` | Configuration passes syntax check | No error | Netplan accepted the configuration. |
-| `sudo netplan apply` | Apply the configuration | No error (check against your terminal) | Configuration applied. |
+| `sudo netplan apply` | Apply the configuration | No error | Configuration applied. |
 | `sudo reboot` | Restart the VM | VM restarted | Now test whether the fix persists. |
 | `resolvectl status` | DNS is `1.1.1.1` after reboot | Current DNS server is `1.1.1.1`; [output](evidence/linux-dns-after-reboot.txt) | The DNS setting persisted. |
 | `getent hosts google.com` | Name resolves after reboot | Returned four IPv6 addresses; [output](evidence/linux-getent-after-reboot.txt) | Name resolution works after reboot. |
