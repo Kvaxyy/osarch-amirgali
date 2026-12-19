@@ -86,7 +86,7 @@ On Windows, PowerShell was easier for the decisive step. `Get-NetFirewallRule` c
 | `linux-ping-ip.txt` | `8.8.8.8` answered 4/4 pings while DNS was failing. |
 | `linux-resolvectl-status.txt` | The upstream DNS server during the fault was `10.255.255.53`. |
 | `linux-resolv-conf.txt` | `/etc/resolv.conf` used the normal local `127.0.0.53` stub. |
-| `linux-getent-temporary.txt` | Name resolution worked after temporarily switching the DNS server to `1.1.1.1`. |
+| `linux-getent-hosts.txt` | Name resolution worked after temporarily switching the DNS server to `1.1.1.1`. |
 | `linux-dns-after-reboot.txt` | The active DNS server was still `1.1.1.1` after reboot. |
 | `linux-getent-after-reboot.txt` | `google.com` resolved after reboot. |
 | `linux-ping-after-reboot.txt` | Internet connectivity by IP remained working after reboot. |
