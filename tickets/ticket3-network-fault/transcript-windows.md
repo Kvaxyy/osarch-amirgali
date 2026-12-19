@@ -46,7 +46,7 @@ Rows are in the order the commands were run. Dead ends are kept in. Long output 
 |---|---|---|---|---|
 | 25 | `netsh advfirewall firewall delete rule name="Delivery Optimization (Outbound)" dir=out` | "Deleted 1 rule(s)." | "No rules match the specified criteria." | Nothing was left to delete: the rule was already gone when this ran. |
 | 26 | `netsh advfirewall firewall show rule name="Delivery Optimization (Outbound)"` | "No rules match the specified criteria." | "No rules match the specified criteria." | The rule is no longer in the configuration |
-| 27 | **Reboot** | | | |
+| 27 | **reboot** | Windows restarts | Windows restarted successfully | Check the network again after reboot to confirm the fix persisted |
 | 28 | `ping 10.0.2.2` | reply from the gateway | 4/4 replies, <1 ms, 0% loss | The gateway is reachable with the rule deleted |
 | 29 | `ping 8.8.8.8` | replies | 4/4 replies, 82–84 ms (average 83 ms), 0% loss | The internet by IP works without the rule |
 | 30 | `nslookup google.com` | an IP address | Answer from 10.0.2.3 with several IPv6 and IPv4 addresses | Names resolve |
