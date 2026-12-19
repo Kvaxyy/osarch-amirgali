@@ -2,8 +2,6 @@
 
 Rows are in the order the commands were run. Dead ends are kept in. Long output is saved in `evidence/` and linked from the row. This table was put together from the screenshots and saved output of the lab session, with AI help (declared in the root README).
 
-[TODO: add the Step 0 "before the fault" row if you saved `evidence\windows-beforefault.txt`.]
-
 ## Finding the fault
 
 | # | Command | Expected | Got | Concluded |
