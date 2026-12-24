@@ -1,3 +1,5 @@
+# Amirgali Aruzhan. Group-5.
+## Step 3 — The fifteen questions.
 ### Q1 — stop a service
 **Answer:** `Stop-Service`. The `-Force` parameter stops a service even if it has dependent services.  
 **Path:** `Get-Command -Verb Stop` → `Get-Help Stop-Service -Examples` → `Get-Help Stop-Service -Parameter Force`  
